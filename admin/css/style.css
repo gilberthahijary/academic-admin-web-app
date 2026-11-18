@@ -1,0 +1,20 @@
+/* Custom styles for admin pages */
+
+/* Make the table narrower and centered */
+.table {
+    max-width: 90%;
+    margin: 0 auto;
+}
+
+/* Reduce letter spacing in table cells */
+.table td, .table th {
+    letter-spacing: -0.5px;
+    padding: 0.5rem 0.75rem; /* Adjust padding if needed */
+}
+
+/* Alternatively, if you want to adjust the column layout */
+.col-10 {
+    max-width: 70%;
+}
+
+                
